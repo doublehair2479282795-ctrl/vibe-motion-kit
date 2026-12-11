@@ -1,0 +1,10 @@
+node_modules/
+output/
+*.mp4
+*.mov
+*.wav
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
