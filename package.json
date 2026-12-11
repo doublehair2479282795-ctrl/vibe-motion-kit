@@ -1,0 +1,23 @@
+{
+  "name": "vibe-motion-kit",
+  "version": "1.0.0",
+  "description": "Deterministic 60fps WebGL2 / Three.js / Canvas2D offline motion graphics engine & 5 production visual modules extracted from Double SPI's 2027 Showreel.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Double SPI",
+  "scripts": {
+    "preview:01": "node demos/01-liquid-sdf-truchet/render.mjs --preview",
+    "preview:02": "node demos/02-solari-split-flap/render.mjs --preview",
+    "preview:03": "node demos/03-crt-crash-bios-reboot/render.mjs --preview",
+    "preview:04": "node demos/04-halffloat-64x-confetti/render.mjs --preview",
+    "preview:05": "node demos/05-stencil-6medium-slice/render.mjs --preview",
+    "render:01": "node demos/01-liquid-sdf-truchet/render.mjs",
+    "render:02": "node demos/02-solari-split-flap/render.mjs",
+    "render:03": "node demos/03-crt-crash-bios-reboot/render.mjs",
+    "render:04": "node demos/04-halffloat-64x-confetti/render.mjs",
+    "render:05": "node demos/05-stencil-6medium-slice/render.mjs"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  }
+}
